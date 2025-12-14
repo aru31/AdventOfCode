@@ -2,7 +2,6 @@
 
 ![AoC 2025](https://img.shields.io/badge/Advent%20of%20Code-2025-brightgreen)
 ![Language](https://img.shields.io/badge/Language-Go-blue)
-![Stars](https://img.shields.io/badge/Stars-24%20%2F%2050-yellow)
 
 Welcome to my repository for [Advent of Code 2025](https://adventofcode.com/2025)! This repo contains my solutions to the daily programming puzzles, written entirely in **Go**.
 
