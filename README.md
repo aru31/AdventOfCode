@@ -1,9 +1,8 @@
-# Advent of Code 2025 🎄
+# Advent of Code 🎄
 
-![AoC 2025](https://img.shields.io/badge/Advent%20of%20Code-2025-brightgreen)
 ![Language](https://img.shields.io/badge/Language-Go-blue)
 
-Welcome to my repository for [Advent of Code 2025](https://adventofcode.com/2025)! This repo contains my solutions to the daily programming puzzles, written entirely in **Go**.
+Welcome to my repository for [Advent of Code](https://adventofcode.com)! This repo contains my solutions to the daily programming puzzles, written entirely in **Go**.
 
 ## 🤖 A Note on AI Usage
 
@@ -14,7 +13,7 @@ Transparency is important to me. As I work through these challenges, my goal is 
 
 ## 📂 Repository Structure
 
-The repository is organized by day. Each directory contains the source code and the input file for that specific puzzle.
+The repository is organized by day. Each directory (per year) contains the source code and the input file for that specific puzzle.
 
 ```text
 ├── Day1/
